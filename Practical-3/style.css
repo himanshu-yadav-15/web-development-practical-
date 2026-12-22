@@ -1,0 +1,11 @@
+body{font-family:Verdana,sans-serif;background:#eaf2f1;color:#17302e;margin:0;padding:20px}
+h1{text-align:center;color:#0b5d57}
+main{display:flex;gap:20px;justify-content:center}
+section{width:30%;background:#fff;border:2px solid #0b5d57;border-radius:8px;padding:20px;margin:8px 0}
+section:hover{background:#fff6d6}
+a{color:#0b5d57}
+a:hover{color:#b4410e}
+@media (max-width:700px){
+  main{flex-direction:column}
+  section{width:auto}
+}

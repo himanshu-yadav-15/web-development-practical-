@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Simple Calculator</title>
+<style>
+body{font-family:sans-serif;max-width:320px;margin:30px auto;padding:0 16px}
+input{width:100%;padding:8px;margin-bottom:10px;box-sizing:border-box}
+button{padding:10px 18px;font-size:18px}
+#result{font-weight:bold}
+</style>
+</head>
+<body>
+<h1>Calculator</h1>
+<label for="a">First number</label><input id="a" type="number" step="any">
+<label for="b">Second number</label><input id="b" type="number" step="any">
+<button id="add" aria-label="Add">+</button>
+<button id="sub" aria-label="Subtract">−</button>
+<button id="mul" aria-label="Multiply">×</button>
+<button id="div" aria-label="Divide">÷</button>
+<p id="result" aria-live="polite">Result:</p>
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,7 @@
+body{font-family:sans-serif;margin:0;background:#f4f6fb;color:#1c2340}
+header{background:#24306b;color:#fff;padding:16px;text-align:center}
+nav a{color:#ffd76a;margin:0 8px}
+img{display:block;width:100%;max-width:800px;margin:auto}
+main{max-width:640px;margin:auto;padding:16px}
+table{width:100%;border-collapse:collapse;background:#fff}
+th,td{border:1px solid #9aa3c7;padding:8px;text-align:left}

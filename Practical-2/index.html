@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TechFest 2027 Registration</title>
+<style>
+body{font-family:sans-serif;max-width:460px;margin:auto;padding:16px}
+input,select{width:100%;padding:8px;margin:4px 0 12px;box-sizing:border-box}
+input[type=radio],input[type=checkbox]{width:auto}
+button{padding:8px 18px}
+</style>
+</head>
+<body>
+<h1>TechFest 2027 Registration</h1>
+<p>A college technology festival with coding, design and robotics events.</p>
+<form>
+  <label for="name">Full name</label>
+  <input id="name" name="name" type="text" required minlength="3">
+  <label for="email">Email</label>
+  <input id="email" name="email" type="email" required>
+  <label for="phone">Phone number (10 digits)</label>
+  <input id="phone" name="phone" type="tel" pattern="[0-9]{10}" required>
+  <label for="dob">Date of birth</label>
+  <input id="dob" name="dob" type="date" required>
+  <fieldset>
+    <legend>Event category</legend>
+    <label><input type="radio" name="category" value="coding" required> Coding</label>
+    <label><input type="radio" name="category" value="design"> Design</label>
+    <label><input type="radio" name="category" value="robotics"> Robotics</label>
+  </fieldset>
+  <p><label><input type="checkbox" name="terms" required> I accept the event terms and conditions</label></p>
+  <button type="submit">Submit</button>
+  <button type="reset">Reset</button>
+</form>
+</body>
+</html>
